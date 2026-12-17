@@ -1,0 +1,12 @@
+{
+  "name": "alaska-utility-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first Alaska utility provider lookup by street address (Cloudflare Worker)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node test/utility.test.mjs"
+  }
+}

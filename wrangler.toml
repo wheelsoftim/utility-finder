@@ -1,0 +1,20 @@
+name = "utility-finder"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Uncomment and customize to deploy on your own domain:
+# routes = [
+#   { pattern = "wheelsoftim.com/utilities*", zone_name = "wheelsoftim.com" },
+#   { pattern = "www.wheelsoftim.com/utilities*", zone_name = "wheelsoftim.com" }
+# ]
+
+[triggers]
+# Sundays 12:00 UTC. Cloudflare uses 1-7 or SUN-SAT for day of week (0 is rejected).
+crons = ["0 12 * * SUN"]
+
+# Optional KV namespace for weekly provider validation status and cached snapshots.
+# Create with: npx wrangler kv namespace create UTILITIES_KV
+# [[kv_namespaces]]
+# binding = "UTILITIES_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
